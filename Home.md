@@ -1,8 +1,8 @@
 Hello adventurer, welcome to the Not enough DLCs wiki!
 
-### Get started with the basics
+*Get started with the basics*
 
-### What brings you here?
+**What brings you here?**
 What are those 'DLCs'?
 > DLCs (or Downloadable Content) is additional content or features, usually locked behind a paywall. In the context of this mod, DLCs are a bunch of mostly vanilla features locked behind a paywall with fake money.
 
