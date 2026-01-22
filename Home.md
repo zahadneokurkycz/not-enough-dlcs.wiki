@@ -2,7 +2,7 @@ Hello adventurer, welcome to the Not enough DLCs wiki!
 
  
 
-\>> *Get started with the basics* <<
+[\>> *Get started with the basics* <<](https://github.com/zahadneokurkycz/not-enough-dlcs/wiki/Basics)
 
  
 
