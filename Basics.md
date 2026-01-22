@@ -5,9 +5,11 @@ Even though DLC stands for "Downloadable content" don't worry, you don't need to
 
 How do you pay for it, you may ask and it's pretty simple: for in-game "transactions" we use "Minecraft dollar which is just an item.
 
+So, enough talks, let's get started!
+
  
 
-## So lets get started
+# Get started
 When you (in-game) press the _**M**_ key (note: this has to be done mid-gameplay - nothing will happen if you press _**M**_ in some menus or GUIs) a new menu will open
 This menu is called **The Account menu**.
 
