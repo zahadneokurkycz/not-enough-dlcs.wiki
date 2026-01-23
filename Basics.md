@@ -13,4 +13,4 @@ So, enough talks, let's get started!
 When you (in-game) press the _**M**_ key (note: this has to be done mid-gameplay - nothing will happen if you press _**M**_ in some menus or GUIs) a new menu will open
 This menu is called **The Account menu**.
 
-Here, you can borrow some money for a good start, buy DLCs or other things in the shop like ammo for your gun (yes, there are guns in this mod) or pay or view your debt. Try it!
+Here, you can [borrow](https://github.com/zahadneokurkycz/not-enough-dlcs/wiki/Debt#how-to-borrow-some-in-game-currency) some money for a good start, buy DLCs or other things in the shop like ammo for your gun (yes, there are guns in this mod) or [pay](https://github.com/zahadneokurkycz/not-enough-dlcs/wiki/Debt#how-to-pay-off-debt) or view your [debt](https://github.com/zahadneokurkycz/not-enough-dlcs/wiki/Debt). Try it!
