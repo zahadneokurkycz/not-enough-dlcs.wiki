@@ -1,3 +1,5 @@
+Note: This page is for in-game debt and loans only. If you just wanna make some in-game currency, please refer [here](https://github.com/zahadneokurkycz/not-enough-dlcs/wiki/How-to-get-money)
+
 ## How to borrow some in-game currency?
 Firtly, you can borrow money by pressing the `M` key on your keyboard and clicking on the `Borrow money` button. There, you can specify, how much do you want to borrow. It can be any full number (arab numerals only) between 1 and 40 $ (included).
 
