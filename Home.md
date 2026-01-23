@@ -13,7 +13,7 @@ What are those 'DLCs'?
 
 How to get money?
 
-How does debt work?
+[How does debt work?](https://github.com/zahadneokurkycz/not-enough-dlcs/wiki/Debt)
 
 Learn more about structures
 
