@@ -1,6 +1,6 @@
 There are serveral options how to get some in-game currency:
 
-### 1. Borrowing some
+### [1. Borrowing some](https://github.com/zahadneokurkycz/not-enough-dlcs/wiki/Debt)
 ### 2. Trading with villagers and wandering traders
 ### 3. Crafting
 ### 4. Theft
